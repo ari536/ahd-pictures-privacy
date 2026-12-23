@@ -1,0 +1,21 @@
+AHD Pictures Privacy Policy
+
+Effective date: December 23, 2026
+
+Ari Dubner operates AHD Pictures. This policy covers the AHD Pictures iOS app and App Clip, and ahd.pictures. Questions may be sent to contact@aridubnerfilm.com.
+
+App features
+The app and App Clip present portfolio information. Copy Email places the AHD Pictures email address on your device’s clipboard. Save Contact presents an iOS contact or share interface; you choose whether to save or share the contact card. When you use an iOS share sheet, information is sent to the destination you select.
+
+Video playback
+Selecting a film may load an embedded Vimeo player. Your device connects to Vimeo to deliver the video. Vimeo says it automatically collects information such as IP address, approximate location derived from IP, browser, operating system, basic device information and referring page. Vimeo may use cookies and similar technologies, including for player preferences and video-owner analytics. Vimeo’s practices and retention are described in its privacy policy: https://vimeo.com/legal/privacy/policy. Its player-cookie details are at https://help.vimeo.com/hc/en-us/articles/26080940921361-Vimeo-Player-Cookies.
+
+Website and policy hosting
+Explore Portfolio opens ahd.pictures in a browser. The website is hosted by Netlify, which processes requests to deliver the site and may process technical information, including IP addresses, for operation and security. AHD Pictures does not intentionally add analytics, cookies or a contact form to the site. This does not mean hosting or embedded services collect no information. Netlify’s practices are described at https://www.netlify.com/privacy/.
+
+This policy is hosted on GitHub Pages. GitHub says it logs and stores the IP addresses of visitors to Pages sites for security. See https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages and https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
+
+Apple provides App Clip invocation and app distribution services and may process information under its own privacy policy. If you email AHD Pictures, your email service and AHD Pictures receive the address and contents you choose to send. AHD Pictures uses inquiries to respond and manage correspondence and retains them as long as needed for those purposes or legal obligations.
+
+Requests
+To ask about this policy or request access to or deletion of information in your correspondence, contact contact@aridubnerfilm.com. Requests will be considered subject to applicable law. Vimeo, Netlify, GitHub and Apple control data they process under their own policies; contact the relevant provider about information it holds.
